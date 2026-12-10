@@ -48,7 +48,7 @@ When you open an app you track, Awor is usually asleep. To put the clock in your
 | Kind | start, update, goal point, end, or tidy-up |
 | An address for your island | either the push address Apple gives Awor for opening an island, or the name of the private channel our server made for this visit |
 | One time | when the clock should hold still, or when the Lock Screen card should go |
-| A goal-point number | 0 to 99: how many goal points this visit has reached (Timer only) |
+| A goal-point number | 0 to 99. On Stopwatch, how many half hours this visit has passed. On Timer, which of your goal points you've passed today. |
 | A retry flag | yes or no: a repeat of a close that failed |
 
 Our server refuses any message with anything else in it.
@@ -59,7 +59,7 @@ Our server refuses any message with anything else in it.
 
 **What our server keeps:** for each visit it opens a private channel with Apple and keeps that channel's name (a random string Apple makes) and an hour by which to delete it. Nothing else: no push address, no app, no person, and no time finer than the hour. The name is deleted within about two hours of the visit ending, or about six to seven hours after the last message if the visit's close never arrived. Our server writes nothing you send into its logs.
 
-**What our host keeps.** Our server runs on Supabase. Supabase keeps a request log that records, for each message, the time, your IP address, a rough location worked out from it (city, region and time zone), and the label iOS adds to web requests, which names the app and system version. It doesn't record the message itself. Supabase keeps this log for 1 day on our current plan (7 days if the plan changes). We read it only to find faults, never to learn about you.
+**What our host keeps.** Our server runs on Supabase. Supabase keeps a request log that records, for each message, the time, your IP address, a rough location worked out from it (city, region and time zone), and the label iOS adds to web requests, which names the app and system version. It doesn't record the message itself. Supabase keeps this log for up to 7 days. We read it only to find faults, never to learn about you.
 
 **What someone running the server could work out.** Messages arrive while you're in a tracked app. So whoever runs the server could tell *when* someone was in one of their tracked apps, roughly for how long, and when a goal point was reached. They couldn't tell which app. With the IP address in the host's log, they could group messages that come from the same network. We tell you this because it's true, not because we do it.
 
@@ -94,7 +94,7 @@ We keep emails only as long as we need them to answer you, and delete them when 
 |---|---|---|
 | Your apps, visits, totals, settings, technical record | Your iPhone | Until you delete them or Awor |
 | A visit's channel name and delete-by hour | Our server's one table | About two hours after the visit ends; about six to seven hours after the last message if the close never arrived |
-| Request log (time, IP address, rough location, app and iOS label) | Supabase | 1 day on the current plan |
+| Request log (time, IP address, rough location, app and iOS label) | Supabase | Up to 7 days |
 | Emails you send us | Our email | Until answered, or until you ask us to delete them |
 | TestFlight and App Store data | Apple, shown to us in App Store Connect | Apple's terms |
 
