@@ -5,7 +5,7 @@ permalink: /privacy
 
 # Awor privacy policy
 
-*Last updated: 10 December 2026*
+*Last updated: 11 December 2026*
 
 Awor shows you, live, how long you've been inside the apps you choose. The apps you pick and your daily totals stay on your phone. One small thing does leave it: the signal that keeps your clock moving while Awor is closed. This page says exactly what that is.
 
@@ -13,7 +13,7 @@ Awor shows you, live, how long you've been inside the apps you choose. The apps 
 
 - **The apps you pick and your daily totals stay on your phone.** So do your visits, receipts, goal and settings.
 - **We don't collect your name, email or contact details.** This version of Awor has no sign-in.
-- **To move the clock while Awor is closed, your phone sends small timing signals through our server to Apple.** They carry no app names, no time used and no totals. Our server keeps none of them.
+- **To move the clock while Awor is closed, your phone sends small timing signals through our server to Apple.** They carry no app names and no totals. Our server keeps none of them.
 - **Our server's host keeps a short request log**, which includes your IP address. We use it only to find faults.
 - **We don't sell or share your data** with advertisers, data brokers or analytics companies, and we don't track you across other companies' apps or websites.
 
@@ -53,17 +53,19 @@ When you open an app you track, Awor is usually asleep. To put the clock in your
 
 Our server refuses any message with anything else in it.
 
-**Never sent:** which app you're in, how long you've been there, your totals, your goal, any words from the screen, your name, your email, or any device ID other than Apple's push address.
+**Never sent:** which app you're in, your totals, your goal, any words from the screen, your name, your email, or any device ID other than Apple's push address.
 
 **How often:** one message when a visit starts, then about one every one to two minutes while you stay, then one at the end.
 
-**What our server keeps:** for each visit it opens a private channel with Apple and keeps that channel's name (a random string Apple makes) and an hour by which to delete it. Nothing else: no push address, no app, no person, and no time finer than the hour. The name is deleted within about two hours of the visit ending, or about six to seven hours after the last message if the visit's close never arrived. Our server writes nothing you send into its logs.
+**What our server keeps:** for each visit it opens a private channel with Apple and keeps that channel's name (a random string Apple makes), the hour to delete it by, and the latest hour it may be kept to. Nothing else goes with it: no push address, no app, no person, and no time finer than the hour. The name is deleted within about two hours of the visit ending, or about six to seven hours after the last message if the visit's close never arrived.
+
+For up to an hour, it also keeps a scrambled count of how many times a phone has opened an island, so one phone can't block everyone else's. The scramble changes every hour and the count is deleted. Our server writes nothing you send into its logs.
 
 **What our host keeps.** Our server runs on Supabase. Supabase keeps a request log that records, for each message, the time, your IP address, a rough location worked out from it (city, region and time zone), and the label iOS adds to web requests, which names the app and system version. It doesn't record the message itself. Supabase keeps this log for up to 7 days. We read it only to find faults, never to learn about you.
 
 **What someone running the server could work out.** Messages arrive while you're in a tracked app. So whoever runs the server could tell *when* someone was in one of their tracked apps, roughly for how long, and when a goal point was reached. They couldn't tell which app. With the IP address in the host's log, they could group messages that come from the same network. We tell you this because it's true, not because we do it.
 
-**Where it runs.** Awor's Supabase project, with its one table, is in the EU (Ireland).
+**Where it runs.** Awor's Supabase project, with everything our server keeps, is in the EU (Ireland).
 
 ### Apple
 
@@ -93,7 +95,8 @@ We keep emails only as long as we need them to answer you, and delete them when 
 | What | Where | How long |
 |---|---|---|
 | Your apps, visits, totals, settings, technical record | Your iPhone | Until you delete them or Awor |
-| A visit's channel name and delete-by hour | Our server's one table | About two hours after the visit ends; about six to seven hours after the last message if the close never arrived |
+| A visit's channel name and its delete-by hours | Our server | About two hours after the visit ends; about six to seven hours after the last message if the close never arrived |
+| A scrambled count of the islands a phone has opened | Our server | Up to an hour |
 | Request log (time, IP address, rough location, app and iOS label) | Supabase | Up to 7 days |
 | Emails you send us | Our email | Until answered, or until you ask us to delete them |
 | TestFlight and App Store data | Apple, shown to us in App Store Connect | Apple's terms |
@@ -107,7 +110,7 @@ We keep emails only as long as we need them to answer you, and delete them when 
 
 ## Your rights
 
-UK data protection law gives you the right to ask for a copy of what we hold about you, to have it corrected or deleted, and to object to how we use it. We hold very little: only emails you send us, and for one day the host's request log. To use these rights, email [awor6580@gmail.com](mailto:awor6580@gmail.com). If you're unhappy with our answer, you can complain to the Information Commissioner's Office (ico.org.uk).
+UK data protection law gives you the right to ask for a copy of what we hold about you, to have it corrected or deleted, and to object to how we use it. We hold very little: only emails you send us, and for up to 7 days the host's request log. To use these rights, email [awor6580@gmail.com](mailto:awor6580@gmail.com). If you're unhappy with our answer, you can complain to the Information Commissioner's Office (ico.org.uk).
 
 Why we use what we use: the island signal and its request log exist to run the clock you asked for and to keep it working. Apple and Supabase handle this data for us; some of it may be processed outside the UK, under their own safeguards.
 
