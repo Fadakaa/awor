@@ -15,7 +15,7 @@ Awor shows you how long you've been in the apps you choose, live, while you're i
 - Screen Time access for Awor. You allow it once.
 - Live Activities turned on for Awor. They're on unless you turned them off.
 - An internet connection. It keeps the island's clock moving while Awor is closed.
-- An Awor plan, monthly or yearly. New subscribers get the first 7 days free.
+- An Awor plan, monthly or yearly. New subscribers get the first 14 days free.
 
 ## Getting started
 
@@ -53,7 +53,7 @@ In Settings, tap Clock.
 In Settings, tap Apps. Stopping opens Apple's app list: untick the app there. Its receipts stay.
 
 **How do I cancel?**
-Cancel in your Apple Account settings, under Subscriptions. Your plan runs to the end of the time you've paid for, or to the end of your free week. After that, Awor stops tracking until you choose a plan again.
+Cancel in your Apple Account settings, under Subscriptions. Your plan runs to the end of the time you've paid for, or to the end of your free trial. After that, Awor stops tracking until you choose a plan again.
 
 **I have a new phone. How do I get my plan back?**
 Sign in with the same Apple Account, open Awor and tap **Restore purchases**. It's on the plan screen and in Settings.
