@@ -5,7 +5,7 @@ permalink: /privacy
 
 # Awor privacy policy
 
-*Last updated: 18 December 2026*
+*Last updated: 27 December 2026*
 
 Awor shows you, live, how long you've been inside the apps you choose. **The apps you pick and your daily totals stay on your phone.**
 
@@ -43,9 +43,10 @@ They never carry the app you're in, your totals, your limit, anything on your sc
 
 | What | Who | How long |
 |---|---|---|
+| Each message on its way to our server, with your IP address | Cloudflare, which turns away junk before it reaches our server | Not kept: its request logs are switched off. A count per IP address, used to stop floods, lasts up to a minute |
 | A random reference for each visit, with no name, app or phone attached | Our server, in the EU (Ireland) | Deleted within about seven hours of the last message |
 | A scrambled count that stops one phone flooding our server | Our server | Up to an hour |
-| A request log: the time, your IP address, a rough location worked out from it, and your Awor and iOS versions | The company that hosts our server | Up to 7 days. We read it only to find faults |
+| A request log: the time, your IP address, a rough location worked out from it, and your Awor and iOS versions | The company that hosts our server | Up to 7 days. We read it only to find faults. From Awor 1.0.3, it holds Cloudflare's address, not yours |
 | Emails you send us | Our email | Until we've answered, or you ask us to delete them |
 
 We use all of this only to run the clock you asked for and to keep it working. Some of it may be processed outside the UK, under the safeguards of the companies that handle it for us.
